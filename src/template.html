@@ -1,15 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>template</title>
-</head>
-<body>
-
-    <h1>
-        Hello
-    </h1>
-
-</body>
+  </head>
+  <body>
+    <h1>Hello</h1>
+    <div id="weather-search">
+      <label for="location"></label>
+      <select name="location-sel" id="location">
+        <option value="losAngeles">Los Angeles</option>
+        <option value="london">London</option>
+        <option value="tokyo">Tokyo</option>
+        <option value="lisbon">Lisbon</option>
+        <option value="mexicoCity">Mexico City</option>
+      </select>
+      <button id="search">Search Weather</button>
+    </div>
+    <div id="weather-info"></div>
+  </body>
 </html>
