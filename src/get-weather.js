@@ -1,26 +1,3 @@
-const locations = {
-  losAngeles: {
-    latitude: "34.0523",
-    longitude: "-118.2634",
-  },
-  london: {
-    latitude: "51.5139",
-    longitude: "-0.1105",
-  },
-  tokyo: {
-    latitude: "35.6928",
-    longitude: "139.7476",
-  },
-  lisbon: {
-    latitude: "38.7222",
-    longitude: "-9.1394",
-  },
-  mexicoCity: {
-    latitude: "51.5139",
-    longitude: "-0.1105",
-  },
-};
-
 async function getWeather(location) {
   if (!location) {
     alert("Please select a location");

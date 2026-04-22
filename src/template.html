@@ -8,16 +8,95 @@
   <body>
     <h1>Hello</h1>
     <div id="weather-search">
-      <label for="location"></label>
-      <select name="location-sel" id="location">
-        <option value="losAngeles">Los Angeles</option>
-        <option value="london">London</option>
-        <option value="tokyo">Tokyo</option>
-        <option value="lisbon">Lisbon</option>
-        <option value="mexicoCity">Mexico City</option>
-      </select>
+      <input
+        type="text"
+        name="search"
+        id="search-input"
+        placeholder="Location"
+      />
       <button id="search">Search Weather</button>
     </div>
-    <div id="weather-info"></div>
+    <div id="weather-info">
+      <div class="main-info">
+        <p>Location name</p>
+        <p>Country</p>
+        <div>
+          <img
+            src="https://cdn.weatherapi.com/weather/64x64/night/116.png"
+            alt=""
+          />
+          <p id="description">climate description</p>
+        </div>
+        <div class="data-container">
+          <div class="data-title">
+            <img src="./imgs/thermometer.svg" alt="" />
+            <p>Temperature</p>
+          </div>
+          <div class="data-number">
+            <p id="temp-data">50</p>
+            <img class="data-unit" src="" alt="" />
+          </div>
+        </div>
+        <div class="data-container">
+          <div class="data-title">
+            <img src="imgs/thermometer-chevron-up.svg" alt="" />
+            <p>Max Temperature</p>
+          </div>
+          <div class="data-number">
+            <p id="max-temp-data">50</p>
+            <img class="data-unit" src="" alt="" />
+          </div>
+        </div>
+        <div class="data-container">
+          <div class="data-title">
+            <img src="imgs/thermometer-chevron-down.svg" alt="" />
+            <p>Min Temperature</p>
+          </div>
+          <div class="data-number">
+            <p id="min-temp-data">23</p>
+            <img class="data-unit" src="" alt="" />
+          </div>
+        </div>
+        <div class="data-container">
+          <div class="data-title">
+            <img src="" alt="" />
+            <p>Wind Speed</p>
+          </div>
+          <div class="data-number">
+            <p id="wind-speed-data">23</p>
+            <img class="data-unit" src="" alt="" />
+          </div>
+        </div>
+        <div class="data-container">
+          <div class="data-title">
+            <img src="" alt="" />
+            <p>Gust speed</p>
+          </div>
+          <div class="data-number">
+            <p id="gust-speed-data">23</p>
+            <img class="data-unit" src="" alt="" />
+          </div>
+        </div>
+        <div class="data-container">
+          <div class="data-title">
+            <img src="imgs/human.svg" alt="" />
+            <p>Feels Like</p>
+          </div>
+          <div class="data-number">
+            <p id="feels-like-data">32</p>
+            <img class="data-unit" src="" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="api-info">
+      <p>Powered by</p>
+      <a href="https://www.weatherapi.com/" title="Free Weather API"
+        ><img
+          src="//cdn.weatherapi.com/v4/images/weatherapi_logo.png"
+          alt="Weather data by WeatherAPI.com"
+          border="0"
+      /></a>
+    </div>
   </body>
 </html>
