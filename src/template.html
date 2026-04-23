@@ -3,10 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>template</title>
+    <title>Weather app</title>
   </head>
   <body>
-    <h1>Hello</h1>
     <div id="weather-search">
       <input
         type="text"
@@ -18,71 +17,74 @@
     </div>
     <div id="weather-info">
       <div class="main-info">
-        <p>Location name</p>
-        <p>Country</p>
-        <div>
-          <img
-            src="https://cdn.weatherapi.com/weather/64x64/night/116.png"
-            alt=""
-          />
+        <div class="name-background">
+          <p id="location">Location name</p>
+          <p id="country">Country</p>
+        </div>
+        <div class="main">
+          <div class="main-img-container">
+            <img
+              id="condition-img"
+              class="main-img"
+              src="https://cdn.weatherapi.com/weather/64x64/night/116.png"
+              alt=""
+            />
+            <div class="main-data">
+              <div class="data-title">
+                <img id="temp-icon" src="" alt="" />
+              </div>
+              <div class="main-data">
+                <p id="temp-data">50</p>
+                <img class="main-data-unit data-unit" src="" alt="" />
+              </div>
+            </div>
+          </div>
           <p id="description">climate description</p>
         </div>
         <div class="data-container">
           <div class="data-title">
-            <img src="./imgs/thermometer.svg" alt="" />
-            <p>Temperature</p>
-          </div>
-          <div class="data-number">
-            <p id="temp-data">50</p>
-            <img class="data-unit" src="" alt="" />
-          </div>
-        </div>
-        <div class="data-container">
-          <div class="data-title">
-            <img src="imgs/thermometer-chevron-up.svg" alt="" />
+            <img id="max-temp-icon" src="" alt="" />
             <p>Max Temperature</p>
           </div>
-          <div class="data-number">
+          <div class="data">
             <p id="max-temp-data">50</p>
             <img class="data-unit" src="" alt="" />
           </div>
         </div>
         <div class="data-container">
           <div class="data-title">
-            <img src="imgs/thermometer-chevron-down.svg" alt="" />
+            <img id="min-temp-icon" src="" alt="" />
             <p>Min Temperature</p>
           </div>
-          <div class="data-number">
+          <div class="data">
             <p id="min-temp-data">23</p>
             <img class="data-unit" src="" alt="" />
           </div>
         </div>
         <div class="data-container">
           <div class="data-title">
-            <img src="" alt="" />
+            <img id="wind-icon" src="" alt="" />
             <p>Wind Speed</p>
           </div>
-          <div class="data-number">
-            <p id="wind-speed-data">23</p>
-            <img class="data-unit" src="" alt="" />
+          <div class="data">
+            <p id="wind-speed-data">23 Mph</p>
           </div>
         </div>
         <div class="data-container">
           <div class="data-title">
-            <img src="" alt="" />
+            <img id="gust-icon" src="" alt="" />
             <p>Gust speed</p>
           </div>
-          <div class="data-number">
-            <p id="gust-speed-data">23</p>
-            <img class="data-unit" src="" alt="" />
+          <div class="data">
+            <p id="gust-speed-data">23 Mph</p>
           </div>
         </div>
         <div class="data-container">
           <div class="data-title">
-            <img src="imgs/human.svg" alt="" />
+            <img id="human-icon" src="" alt="" />
             <p>Feels Like</p>
           </div>
-          <div class="data-number">
+          <div class="data">
             <p id="feels-like-data">32</p>
             <img class="data-unit" src="" alt="" />
           </div>

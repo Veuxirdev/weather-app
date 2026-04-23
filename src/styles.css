@@ -2,21 +2,140 @@ body {
   /* background-color: black;
   color: white;*/
   box-sizing: border-box;
+  margin: 0;
 }
-img {
+
+.main-info {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.main,
+.data-container,
+#location,
+#country {
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+#weather-search {
+  height: 5vh;
+  display: flex;
+  padding: 15px;
+  justify-content: center;
+  gap: 10px;
+}
+
+#weather-search input {
+  width: 80%;
+  font-size: 24px;
+  padding: 10px;
+}
+
+#weather-search button {
+  font-size: 18px;
+}
+
+#api-info {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+#api-info * {
+  margin: 0;
+}
+
+#weather-info {
+  background: url(./assets/taylor-van-riper-yQorCngxzwI-unsplash.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 80vh;
+}
+
+#location,
+#country {
+  text-align: center;
+}
+
+#location {
+  font-size: 32px;
+}
+
+#country {
+  font-size: 24px;
+  opacity: 0.5;
+}
+
+#description {
+  text-align: center;
+  font-weight: bold;
+}
+
+.main {
+  display: flex;
+  margin: 50px auto;
+  padding: 18px;
+  flex-direction: column;
+}
+
+.main-img-container {
+  display: flex;
+  justify-content: center;
+}
+
+.main-img {
+  width: 100px;
+}
+
+.main-data {
+  display: flex;
+}
+
+.main-data-unit {
+  width: 50px;
+}
+
+#temp-icon {
   height: 100%;
-  margin: 0 25px;
+  width: 50px;
+}
+
+#temp-data {
+  font-size: 28px;
 }
 
 .data-container {
   display: flex;
-  width: 330px;
   gap: 100px;
+  padding: 0 10px;
   justify-content: space-between;
   align-items: center;
 }
 
+.data-container img {
+  height: 100%;
+  width: 25px;
+  margin: 0;
+}
+
+.data {
+  width: 70px;
+}
+
+.data-title p {
+  margin-left: 10px;
+}
+
 .data-title,
-.data-number {
+.data,
+.main-data {
   display: flex;
+  align-items: center;
 }
