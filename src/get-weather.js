@@ -4,7 +4,7 @@ async function getWeather(search) {
     console.error("Location not specified");
     return;
   }
-  const url = `http://api.weatherapi.com/v1/current.json?key=f9123b2cf4124248b14193203262104&q=${search}&aqi=no`;
+  const url = `https://api.weatherapi.com/v1/current.json?key=f9123b2cf4124248b14193203262104&q=${search}&aqi=no`;
   try {
     const response = await fetch(url);
     const locationWeather = await response.json();
